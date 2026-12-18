@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "target": {
+    "account": "fahedh",
+    "project": "bird-count-test",
+    "service": "gh-pages",
+    "environment": "github-pages"
+  },
+  "files": [
+    "counter.js",
+    "index.html",
+    "styles.css"
+  ]
+}
