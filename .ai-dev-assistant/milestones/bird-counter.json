@@ -1,0 +1,8 @@
+{
+  "milestone": "bird-counter",
+  "checks": {
+    "bird-counter-list": { "test": "garden birds start at zero with accessible add buttons", "file": "test/counter.test.mjs" },
+    "bird-counter-count": { "test": "adding birds updates only their counts and the total", "file": "test/counter.test.mjs" },
+    "bird-counter-visit": { "test": "a new visit starts all counts fresh", "file": "test/counter.test.mjs" }
+  }
+}

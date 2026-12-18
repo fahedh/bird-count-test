@@ -1,0 +1,7 @@
+{
+  "checks": [["npm", "test"]],
+  "install": ["npm", "install"],
+  "startCommand": ["node", "scripts/serve.mjs"],
+  "devServerUrl": "http://127.0.0.1:8000/",
+  "devServer": { "command": ["node", "scripts/serve.mjs"], "url": "http://127.0.0.1:8000/" }
+}
