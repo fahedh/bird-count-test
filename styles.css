@@ -1,0 +1,39 @@
+:root { color-scheme: light; font-family: Arial, sans-serif; color: #293f31; background: #f4f4ea; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { max-width: 1050px; margin: 0 auto; padding: 72px 32px 80px; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 80px; align-items: start; }
+.intro { position: sticky; top: 72px; }
+.eyebrow, .list-hint, .total-label { font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+.eyebrow { color: #778c65; margin: 0 0 28px; }
+.eyebrow span { font-size: 18px; vertical-align: -2px; margin-right: 5px; }
+h1, h2, p { margin-top: 0; }
+h1, h2 { font-family: Georgia, serif; font-weight: 400; }
+h1 { font-size: clamp(48px, 6vw, 72px); line-height: 1.03; letter-spacing: -.04em; margin-bottom: 25px; }
+h1 em { color: #839873; font-weight: 400; }
+.intro-copy { color: #68766a; max-width: 310px; font-size: 16px; line-height: 1.7; }
+.total-card { background: #344f3b; color: #fffef4; padding: 27px 30px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; min-height: 130px; }
+.total-label { color: #c3d3b6; margin-bottom: 10px; }
+.total-caption { font-family: Georgia, serif; font-size: 20px; margin: 0; }
+#total { font-family: Georgia, serif; font-size: 64px; line-height: 1; }
+.list-heading { display: flex; justify-content: space-between; align-items: end; gap: 12px; margin: 46px 0 17px; }
+.list-heading .eyebrow { margin-bottom: 9px; }
+h2 { font-size: 27px; letter-spacing: -.025em; margin-bottom: 0; }
+.list-hint { color: #899589; font-size: 9px; padding-bottom: 4px; white-space: nowrap; }
+.bird-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid #d9dfd3; }
+.bird-list li { display: flex; align-items: center; gap: 16px; min-height: 72px; border-bottom: 1px solid #d9dfd3; }
+.bird-icon { color: #a3ae9e; font-size: 11px; letter-spacing: .06em; width: 22px; }
+.bird-name { flex: 1; font-family: Georgia, serif; font-size: 19px; }
+.bird-count { min-width: 24px; text-align: center; font-size: 17px; font-variant-numeric: tabular-nums; }
+button { width: 46px; height: 46px; flex: 0 0 46px; border: 1px solid #c6d3c2; border-radius: 50%; background: #e5eddf; color: #344f3b; font: 300 27px/1 Arial, sans-serif; cursor: pointer; }
+button:hover { background: #d4e3ce; }
+button:focus-visible { outline: 3px solid #416b48; outline-offset: 3px; }
+.footnote { margin: 25px 0 0; color: #7b8a7b; font-size: 12px; line-height: 1.5; }
+.footnote span { margin-right: 5px; }
+@media (max-width: 700px) {
+  .page { display: block; padding: 40px 22px 56px; }
+  .intro { position: static; }
+  .intro .eyebrow { margin-bottom: 22px; }
+  h1 { font-size: 52px; }
+  .intro-copy { margin-bottom: 32px; }
+  .list-heading { margin-top: 36px; }
+}

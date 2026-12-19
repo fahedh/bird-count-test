@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ea">
+  <title>Garden bird counter</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./counter.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="eyebrow"><span aria-hidden="true">✳</span> A LITTLE TIME IN NATURE</p>
+      <h1>Garden bird<br><em>counter.</em></h1>
+      <p class="intro-copy">A moment to slow down and notice who's visiting. Tap the plus each time you spot a bird.</p>
+    </header>
+
+    <section class="counter" aria-labelledby="birds-heading">
+      <div class="total-card">
+        <div><p class="total-label">YOUR TOTAL</p><p class="total-caption">birds spotted today</p></div>
+        <output id="total" aria-label="Total birds spotted" aria-live="polite">0</output>
+      </div>
+      <div class="list-heading">
+        <div><p class="eyebrow">KEEP A LOOKOUT</p><h2 id="birds-heading">Your garden visitors</h2></div>
+        <span class="list-hint">TAP TO COUNT</span>
+      </div>
+      <ul class="bird-list">
+        <li><span class="bird-icon" aria-hidden="true">01</span><span class="bird-name">Robin</span><span class="bird-count" aria-label="Robin count">0</span><button type="button" aria-label="Add one Robin">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">02</span><span class="bird-name">Blackbird</span><span class="bird-count" aria-label="Blackbird count">0</span><button type="button" aria-label="Add one Blackbird">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">03</span><span class="bird-name">Blue tit</span><span class="bird-count" aria-label="Blue tit count">0</span><button type="button" aria-label="Add one Blue tit">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">04</span><span class="bird-name">Great tit</span><span class="bird-count" aria-label="Great tit count">0</span><button type="button" aria-label="Add one Great tit">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">05</span><span class="bird-name">House sparrow</span><span class="bird-count" aria-label="House sparrow count">0</span><button type="button" aria-label="Add one House sparrow">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">06</span><span class="bird-name">Wood pigeon</span><span class="bird-count" aria-label="Wood pigeon count">0</span><button type="button" aria-label="Add one Wood pigeon">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">07</span><span class="bird-name">Goldfinch</span><span class="bird-count" aria-label="Goldfinch count">0</span><button type="button" aria-label="Add one Goldfinch">+</button></li>
+        <li><span class="bird-icon" aria-hidden="true">08</span><span class="bird-name">Starling</span><span class="bird-count" aria-label="Starling count">0</span><button type="button" aria-label="Add one Starling">+</button></li>
+      </ul>
+      <p class="footnote"><span aria-hidden="true">✳</span> Counts start fresh each time you visit.</p>
+    </section>
+  </main>
+</body>
+</html>
