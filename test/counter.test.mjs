@@ -39,6 +39,17 @@ test('adding birds updates only their counts and the total', () => {
   dom.window.close();
 });
 
+test('each bird button adds one to its count and the total', () => {
+  const dom = visit();
+  const rows = [...dom.window.document.querySelectorAll('.bird-list li')];
+  rows.forEach((row, index) => {
+    row.querySelector('button').click();
+    assert.equal(row.querySelector('.bird-count').textContent, '1');
+    assert.equal(dom.window.document.querySelector('#total').textContent, String(index + 1));
+  });
+  dom.window.close();
+});
+
 test('a new visit starts all counts fresh', () => {
   const first = visit();
   first.window.document.querySelector('.bird-list button').click();
